@@ -10,7 +10,7 @@ def P(t,b=False,i=False,al=None):
     if al is not None: p.alignment=al
 P(TITLE,b=True,al=WD_ALIGN_PARAGRAPH.CENTER); P(AUTH_LINE,al=WD_ALIGN_PARAGRAPH.CENTER); P(AFF_LINE,i=True,al=WD_ALIGN_PARAGRAPH.CENTER); P(CORR_LINE,i=True,al=WD_ALIGN_PARAGRAPH.CENTER)
 P("Article type: Letter",i=True); P("Synopsis: "+SYN)
-P("Keywords: private wells; groundwater arsenic; nitrate; uranium; fluoride; adaptive sampling; risk maps; transferability")
+P("Keywords: private wells; groundwater arsenic; nitrate; uranium; fluoride; adaptive sampling; risk maps; environmental justice; social vulnerability")
 P("Author contributions. "+CONTRIB); P("Funding. "+FUNDING); P("Notes. "+COMPETING); P(AI_DECL); P(CODE)
 P("Data availability: USGS Samples API (https://api.waterdata.usgs.gov/samples-data), USGS State Geologic Map Compilation (https://doi.org/10.5066/F7WH2N65) and NASA POWER (https://power.larc.nasa.gov), all public; result tables are provided as Supporting Data.")
 P("Ethics: no human participants; public well-level data were used.")
