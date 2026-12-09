@@ -1,5 +1,5 @@
 """Author block and declarations shared by the Letter, the Supporting Information and the cover letter."""
-FIRST="P N Bhargav Teja"; SECOND="[Second Author Name]"; AFF="Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India"
+FIRST="Bhargav Teja P N"; SECOND="[Second Author Name]"; AFF="Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India"
 AUTH_LINE=f"{FIRST}¹, {SECOND}¹,*"; AFF_LINE=f"¹ [School/Department], {AFF}"; CORR_LINE=f"*Corresponding author: {SECOND}, [email address]"
 FUNDING="This research received no specific funding."
 COMPETING="The authors declare no competing financial interest."
